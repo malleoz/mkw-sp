@@ -13,6 +13,12 @@ on:
       - 'tools/**'
       - '.github/workflows/run_tidy.yml'
       - '.github/workflows/clean_bmg.yml'
+  workflow_dispatch:
+    paths-ignore:
+      - 'www/**'
+      - 'tools/**'
+      - '.github/workflows/run_tidy.yml'
+      - '.github/workflows/clean_bmg.yml'
 
 jobs:
   build:
